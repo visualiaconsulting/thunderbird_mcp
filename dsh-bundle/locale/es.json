@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Thunderbird Mail",
+    "description": "Conecta el complemento Thunderbird MCP a través de su puente stdio y agrega 49 herramientas para listar cuentas y carpetas, buscar y leer correo, guardar borradores y administrar filtros, contactos y calendarios. Thunderbird debe estar abierto con el complemento instalado: el puente descubre por sí mismo el puerto local y el token de sesión, así que el bundle no guarda ningún secreto. Las llamadas actúan sobre tu buzón real y se ejecutan solo en esta máquina.",
+    "detail": "docs/DETAIL.md"
+  }
+}

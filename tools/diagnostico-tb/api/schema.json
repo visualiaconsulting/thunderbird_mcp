@@ -1,0 +1,15 @@
+[
+  {
+    "namespace": "tbDiag",
+    "functions": [
+      {
+        "name": "run",
+        "type": "function",
+        "async": true,
+        "description": "Recoge el estado del entorno de extensiones de Thunderbird y lo escribe en %TEMP%\\tb-mcp-diag.json",
+        "parameters": [],
+        "returns": { "type": "string" }
+      }
+    ]
+  }
+]

@@ -1,0 +1,19 @@
+# Node
+node_modules/
+pnpm-lock.yaml.bak
+
+# Binarios y artefactos locales
+*.xpi
+*.zip
+connection.json
+*.bak
+
+# Diagnóstico local
+tb-mcp-diag.json
+tb-diag*.json
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,28 @@
+# Bundle MCP para DeepSeek Harness.
+#
+# ANTES DE INSTALAR: ajusta las rutas absolutas marcadas abajo.
+#   command → tu node.exe            (Windows: & (Get-Command node).Source)
+#   args    → mcp-bridge.cjs del clon del upstream
+#   cwd     → carpeta de ese clon
+#
+# El transporte es stdio a propósito: el puente descubre el puerto y el token de
+# sesión desde %TEMP%\thunderbird-mcp\connection.json, así que aquí no se guarda
+# ningún secreto ni hace falta fijar el puerto.
+- insert:
+    - id: thunderbird-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: thunderbird
+        transport: stdio
+        # ── AJUSTA: ruta absoluta a node.exe ─────────────────────────────
+        command: 'C:\Program Files\nodejs\node.exe'
+        # ── AJUSTA: ruta absoluta a mcp-bridge.cjs y su carpeta ──────────
+        args:
+          - 'C:\herramientas\thunderbird-mcp\mcp-bridge.cjs'
+        cwd: 'C:\herramientas\thunderbird-mcp'
+        # Thunderbird frío con buzones IMAP grandes tarda en exponer el servidor.
+        startupTimeoutMs: 30000
+        # getMessage / searchAttachments / refreshFolder pueden superar 60 s.
+        toolCallTimeoutMs: 120000
+        # Falla visible al arrancar en lugar de herramientas fantasma.
+        failOnStartupError: true

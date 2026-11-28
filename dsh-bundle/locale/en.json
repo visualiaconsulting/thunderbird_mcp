@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Thunderbird Mail (MCP)",
+    "description": "Connects the Thunderbird MCP add-on through its stdio bridge and adds 49 tools to list accounts and folders, search and read mail, save drafts, and manage filters, contacts and calendars. Thunderbird must be running with the add-on installed: the bridge discovers the local port and session token by itself, so the bundle stores no secret. Tool calls act on your real mailbox and run only on this machine.",
+    "detail": "docs/DETAIL.md"
+  }
+}
